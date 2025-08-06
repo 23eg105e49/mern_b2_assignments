@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML - Wikipedia Clone</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 10px 20px;
+    }
+    h1 {
+      font-size: 2em;
+      margin: 0.5em 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .main-content {
+      flex: 2 1 60%;
+      min-width: 300px;
+      padding-right: 20px;
+    }
+    .infobox {
+      flex: 1 1 250px;
+      background-color: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      font-size: 0.9em;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    .infobox h2 {
+      text-align: center;
+      background: #eaecf0;
+      margin: -10px -10px 10px;
+      padding: 8px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+    h2.section-title {
+      font-size: 1.5em;
+      margin-top: 1.5em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    img {
+      max-width: 30%;
+      height: auto;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HTML</h1>
+</header>
+
+<div class="container">
+
+  <div class="main-content">
+    <p><strong>HTML</strong> (HyperText Markup Language) is the standard language used to create and structure documents on the World Wide Web. It provides the basic structure of web pages, which is enhanced and modified by other technologies like CSS and JavaScript.</p>
+
+    <h2 class="section-title">History</h2>
+    <p>HTML was created by Tim Berners-Lee in 1991. It was developed as a means to share scientific documents over the Internet. The first official version was HTML 2.0, released in 1995. Since then, HTML has gone through many revisions, with HTML5 being the latest major version standardized in 2014.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 Logo">
+
+    <h2 class="section-title">Key Features</h2>
+    <ul>
+      <li>Allows embedding of images, text, videos, and links</li>
+      <li>Supports semantic elements for better structure</li>
+      <li>Forms and input controls for user interaction</li>
+      <li>Integrates with CSS and JavaScript</li>
+      <li>Accessible and device-independent</li>
+    </ul>
+
+    <h2 class="section-title">Basic Structure</h2>
+    <p>A basic HTML document structure includes the following:</p>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h2 class="section-title">HTML Elements</h2>
+    <p>HTML uses "elements" to structure content. Each element is made of tags like <code>&lt;p&gt;</code> for paragraphs or <code>&lt;a&gt;</code> for links.</p>
+    <ul>
+      <li><code>&lt;h1&gt; to &lt;h6&gt;</code> — Headings</li>
+      <li><code>&lt;p&gt;</code> — Paragraph</li>
+      <li><code>&lt;a href=""&gt;</code> — Hyperlink</li>
+      <li><code>&lt;img src=""&gt;</code> — Image</li>
+      <li><code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> — Containers</li>
+    </ul>
+
+    <h2 class="section-title">Versions</h2>
+    <ul>
+      <li>HTML 1.0 – 1993 (Unofficial)</li>
+      <li>HTML 2.0 – 1995 (First official version)</li>
+      <li>HTML 3.2 – 1997</li>
+      <li>HTML 4.01 – 1999</li>
+      <li>HTML5 – 2014 (Current standard)</li>
+    </ul>
+
+    <h2 class="section-title">Use with CSS and JavaScript</h2>
+    <p>HTML provides the structure of the page, while CSS handles styling, and JavaScript handles interactivity.</p>
+    <p>Example:</p>
+    <pre>
+&lt;style&gt;
+  p { color: blue; }
+&lt;/style&gt;
+&lt;script&gt;
+  alert("Hello, World!");
+&lt;/script&gt;
+    </pre>
+
+    <h2 class="section-title">Conclusion</h2>
+    <p>HTML is the foundational language of the web. Understanding its syntax and structure is essential for web development, whether you're building a simple web page or a complex application.</p>
+  </div>
+
+  <!-- Infobox -->
+  <div class="infobox">
+    <h2>HTML</h2>
+    <p><strong>Type:</strong> Markup language</p>
+    <p><strong>Developed by:</strong> W3C & WHATWG</p>
+    <p><strong>Initial release:</strong> 1991</p>
+    <p><strong>Latest version:</strong> HTML5</p>
+    <p><strong>Filename extension:</strong> .html, .htm</p>
+    <p><strong>Open standard:</strong> Yes</p>
+    <p><strong>Website:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Docs</a></p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/HTML5_logo_resized.svg" alt="HTML Logo">
+  </div>
+</div>
+
+</body>
+</html>

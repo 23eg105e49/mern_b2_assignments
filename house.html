@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML - Wikipedia Clone</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 10px 20px;
+    }
+    h1 {
+      font-size: 2em;
+      margin: 0.5em 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+    .main-content {
+      flex: 2 1 60%;
+      min-width: 300px;
+      padding-right: 20px;
+    }
+    .infobox {
+      flex: 1 1 250px;
+      background-color: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      font-size: 0.9em;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    .infobox h2 {
+      text-align: center;
+      background: #eaecf0;
+      margin: -10px -10px 10px;
+      padding: 8px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+    h2.section-title {
+      font-size: 1.5em;
+      margin-top: 1.5em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1em;
+      background: white;
+    }
+    th, td {
+      border: 1px solid #a2a9b1;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #eaecf0;
+    }
+    tr:nth-child(even) {
+      background-color: #f6f6f6;
+    }
+    img.responsive {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>HTML</h1>
+</header>
+
+<div class="container">
+  <!-- Main content -->
+  <div class="main-content">
+    <p><strong>HyperText Markup Language (HTML)</strong> is the standard markup language for creating web pages and web applications. With the help of technologies like <a href="#">CSS</a> and <a href="#">JavaScript</a>, HTML is used to structure content for the internet.</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 Logo" class="responsive">
+
+    <h2 class="section-title">Overview</h2>
+    <p>HTML is used to structure a web document by defining elements such as headings, paragraphs, links, lists, images, and more. It enables browsers to display text, images, and interactive elements. HTML documents are saved with a <code>.html</code> or <code>.htm</code> extension.</p>
+
+    <h2 class="section-title">History</h2>
+    <p>HTML was created by <strong>Tim Berners-Lee</strong> in 1991 while working at CERN. It has since evolved through various versions, with HTML5 being the current standard, introduced in 2014 and maintained by the W3C.</p>
+
+    <h2 class="section-title">HTML Syntax</h2>
+    <p>HTML uses tags enclosed in angle brackets. For example:</p>
+    <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre>
+
+    <h2 class="section-title">Basic Structure</h2>
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;My First Heading&lt;/h1&gt;
+    &lt;p&gt;My first paragraph.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <h2 class="section-title">HTML Elements</h2>
+    <p>HTML consists of a wide variety of elements such as:</p>
+    <ul>
+      <li><code>&lt;h1&gt;...&lt;/h1&gt;</code> to <code>&lt;h6&gt;...&lt;/h6&gt;</code> for headings</li>
+      <li><code>&lt;p&gt;</code> for paragraphs</li>
+      <li><code>&lt;a&gt;</code> for hyperlinks</li>
+      <li><code>&lt;img&gt;</code> for images</li>
+      <li><code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> for layout and styling</li>
+    </ul>
+
+    <h2 class="section-title">HTML Table Example</h2>
+    <table>
+      <tr>
+        <th>Tag</th>
+        <th>Description</th>
+      </tr>
+      <tr>
+        <td><code>&lt;a&gt;</code></td>
+        <td>Defines a hyperlink</td>
+      </tr>
+      <tr>
+        <td><code>&lt;img&gt;</code></td>
+        <td>Embeds an image</td>
+      </tr>
+      <tr>
+        <td><code>&lt;table&gt;</code></td>
+        <td>Defines a table</td>
+      </tr>
+    </table>
+
+    <h2 class="section-title">HTML Versions</h2>
+    <ul>
+      <li>HTML 2.0 (1995)</li>
+      <li>HTML 3.2 (1997)</li>
+      <li>HTML 4.01 (1999)</li>
+      <li>XHTML (2000)</li>
+      <li><strong>HTML5 (2014 – Present)</strong></li>
+    </ul>
+
+    <h2 class="section-title">See Also</h2>
+    <ul>
+      <li><a href="#">CSS</a></li>
+      <li><a href="#">JavaScript</a></li>
+      <li><a href="#">Web Development</a></li>
+    </ul>
+  </div>
+
+  <!-- Infobox -->
+  <aside class="infobox">
+    <h2>HTML</h2>
+    <p><strong>File extension:</strong> .html, .htm</p>
+    <p><strong>Type code:</strong> text/html</p>
+    <p><strong>Initial release:</strong> 1991</p>
+    <p><strong>Developed by:</strong> W3C & WHATWG</p>
+    <p><strong>Latest version:</strong> HTML5</p>
+    <p><strong>Open format:</strong> Yes</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Example_of_an_HTML_document_structure.png" alt="HTML Structure Example" class="responsive">
+  </aside>
+</div>
+
+</body>
+</html>
